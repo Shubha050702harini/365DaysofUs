@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>365 Days of Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Landing Page -->
+  <main id="landing" class="fullscreen">
+    <div class="card">
+      <h1>365 Days of Us <span class="tiny-heart"><span class="core"></span></span></h1>
+      <p class="lead">A little map of our moments — soft, silly & true.</p>
+      <button id="enterBtn" class="enter-btn">Enter Our Journey ❤️</button>
+      <button id="playMusicBtn" class="enter-btn" style="margin-top:10px;">Play Music 🎵</button>
+      <audio id="bgm" loop>
+        <source src="assets/bgm.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </main>
+
+  <!-- Journey Container -->
+  <section id="journeyPage" class="journey-container" style="display:none">
+    <svg class="journey-path" id="journeyPath"></svg>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
